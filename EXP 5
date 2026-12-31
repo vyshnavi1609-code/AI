@@ -1,0 +1,27 @@
+def vacuum_cleaner(rooms):
+    for room in rooms:
+        print(f"Checking Room {room}")
+
+        if rooms[room] == "Dirty":
+            print(f"Room {room} is Dirty.")
+            print("Cleaning...")
+            rooms[room] = "Clean"
+        else:
+            print(f"Room {room} is already Clean.")
+
+        print()
+
+    print("Final State of Rooms:")
+    for room in rooms:
+        print(f"Room {room}: {rooms[room]}")
+
+
+# Initial State
+rooms = {
+    "A": "Dirty",
+    "B": "Clean",
+    "C": "Dirty",
+    "D": "Dirty"
+}
+
+vacuum_cleaner(rooms)
